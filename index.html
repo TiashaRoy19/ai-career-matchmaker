@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Career Matchmaker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="app-shell">
+        <section class="hero">
+            <p class="eyebrow">AI Career Matchmaker</p>
+            <h1>Upload a CV and preview a likely placement role.</h1>
+            <p>An AI-powered application that analyzes a student's CV and predicts the job role they are most likely to get placed in. Provides personalized career path recommendations.</p>
+        </section>
+
+        <section class="workspace">
+            <div class="upload-card" id="uploadCard">
+                <div class="upload-icon">CV</div>
+                <h2>Upload CV to Find Your Match</h2>
+                <p>Drag and drop your CV file or browse from your device.</p>
+                <input type="file" id="fileInput" accept=".pdf,.docx">
+                <button id="analyzeBtn">Analyze CV</button>
+            </div>
+
+            <div class="loader" id="loader" hidden>
+                <div class="spinner"></div>
+                <p>AI is analyzing your profile...</p>
+            </div>
+
+            <div class="result-card" id="resultCard" hidden>
+                <div class="score-block">
+                    <span>94%</span>
+                    <small>Match Confidence</small>
+                </div>
+                <h2>Predicted Role: Machine Learning Engineer</h2>
+                <p>Based on your Python, AI Fundamentals, and MATLAB skills.</p>
+                <ul>
+                    <li>Strong foundation in Data Structures</li>
+                    <li>Tip: Add more cloud deployment projects (AWS/GCP) to increase chances.</li>
+                </ul>
+                <button id="resetBtn">Analyze Another CV</button>
+            </div>
+        </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>

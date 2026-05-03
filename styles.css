@@ -1,0 +1,137 @@
+:root {
+    --bg: #091018;
+    --panel: #111827;
+    --line: rgba(255,255,255,0.12);
+    --text: #f8fafc;
+    --muted: #a7b0c0;
+    --teal: #2dd4bf;
+    --rose: #fb7185;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Inter, Arial, sans-serif;
+    color: var(--text);
+    background:
+        linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px),
+        var(--bg);
+    background-size: 42px 42px;
+}
+
+.app-shell {
+    width: min(1080px, calc(100% - 32px));
+    margin: 0 auto;
+    padding: 56px 0;
+}
+
+.hero {
+    max-width: 760px;
+    margin-bottom: 32px;
+}
+
+.eyebrow {
+    color: var(--teal);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+h1 {
+    font-size: clamp(2.4rem, 6vw, 4.8rem);
+    line-height: 1;
+    margin: 0 0 18px;
+}
+
+h2 {
+    margin: 0 0 12px;
+}
+
+p,
+li {
+    color: var(--muted);
+}
+
+.workspace {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+}
+
+.upload-card,
+.result-card,
+.loader {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: rgba(17, 24, 39, 0.82);
+    padding: 28px;
+}
+
+.upload-icon {
+    width: 62px;
+    height: 62px;
+    display: grid;
+    place-items: center;
+    border-radius: 8px;
+    background: linear-gradient(135deg, var(--teal), var(--rose));
+    color: #071018;
+    font-weight: 900;
+    margin-bottom: 18px;
+}
+
+input {
+    display: block;
+    width: 100%;
+    margin: 18px 0;
+    padding: 14px;
+    border: 1px dashed var(--line);
+    border-radius: 8px;
+    color: var(--muted);
+}
+
+button {
+    border: 0;
+    border-radius: 8px;
+    padding: 13px 18px;
+    background: linear-gradient(135deg, var(--teal), var(--rose));
+    color: #071018;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.loader {
+    text-align: center;
+}
+
+.spinner {
+    width: 48px;
+    height: 48px;
+    margin: 0 auto 16px;
+    border: 4px solid var(--line);
+    border-top-color: var(--teal);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+.score-block span {
+    display: block;
+    color: var(--teal);
+    font-size: 4rem;
+    font-weight: 900;
+    line-height: 1;
+}
+
+.score-block small {
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
